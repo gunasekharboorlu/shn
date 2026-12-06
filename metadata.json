@@ -1,0 +1,8 @@
+{
+  "name": "CONTINUUM",
+  "description": "Offline-first, cross-device workspace recovery platform that preserves your workspace data, UI context, navigation, and workflow state across every device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
